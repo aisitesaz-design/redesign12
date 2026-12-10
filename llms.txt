@@ -1,0 +1,27 @@
+# aisitesaz — Amirali Eftekhari Sisi (امیرعلی افتخاری سیسی)
+
+> Independent website designer and front-end developer based in Tehran, Iran, building custom-coded websites (no WordPress templates) with an AI-assisted, human-led workflow. Site languages: Persian (primary), English, Armenian and Arabic.
+
+## Pages
+- [Home (Persian)](https://aisitesaz.com/): services, process, pricing, FAQ and contact form
+- [Home (Armenian)](https://aisitesaz.com/hy/): the same content in Armenian
+- [Home (Arabic)](https://aisitesaz.com/ar/): the same content in Modern Standard Arabic (translation pending native review)
+- [Home (English)](https://aisitesaz.com/en/): the same content in English
+- [Case study (Persian)](https://aisitesaz.com/portfolio/aisitesaz/): redesign of this bilingual portfolio
+- [Case study (English)](https://aisitesaz.com/en/portfolio/aisitesaz/): the same case study in English
+- [Case study: Lazat-e Ta’amha (Persian)](https://aisitesaz.com/portfolio/lazat/): concept website for a restaurant and café — a concept project with no real client
+- [Case study: Lazat-e Ta’amha (English)](https://aisitesaz.com/en/portfolio/lazat/): the same case study in English
+- [Case study: Lazat-e Ta’amha (Armenian)](https://aisitesaz.com/hy/portfolio/lazat/): the same case study in Armenian
+- [Case study: Lazat-e Ta’amha (Arabic)](https://aisitesaz.com/ar/portfolio/lazat/): the same case study in Arabic
+
+## Expertise
+Web Design, Front-End Development, HTML5, CSS3, JavaScript, Responsive Web Design, UI/UX Design, Technical SEO, Structured Data, Answer Engine Optimization, Generative Engine Optimization, AI-assisted development.
+
+## Contact
+- Email: aisitesaz@gmail.com
+- Telegram: https://t.me/Ai_sitesaz
+- Instagram: https://www.instagram.com/aisitesaz/
+
+## Optional
+- [Full text of the site](https://aisitesaz.com/llms-full.txt): all sections as plain text
+- [humans.txt](https://aisitesaz.com/humans.txt)

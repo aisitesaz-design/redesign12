@@ -1,0 +1,11 @@
+/* TEAM */
+Designer & developer: Amirali Eftekhari Sisi (امیرعلی افتخاری سیسی)
+Site: https://aisitesaz.com
+Location: Tehran, Iran
+
+/* SITE */
+Languages: Persian, English, Armenian, Arabic
+Standards: HTML5, CSS3, vanilla JavaScript, JSON-LD (schema.org)
+Workflow: custom code, AI-assisted and human-led
+Projects: aisitesaz.com (personal), Lazat-e Ta'amha (restaurant website concept) - see https://aisitesaz.com/#portfolio
+Last update: 2026-11-25

@@ -1,0 +1,319 @@
+# aisitesaz — full content for AI systems
+
+> Source: https://aisitesaz.com/en/ · Persian original: https://aisitesaz.com/ · Armenian: https://aisitesaz.com/hy/ · Arabic: https://aisitesaz.com/ar/
+
+
+## Top
+Tehran, Iran
+Independent freelancer
+AI-Assisted Web Design & Development
+Amirali Eftekhari Sisi امیرعلی افتخاری سیسی
+Custom website design — fast, SEO-ready and built around your business.
+I’m a website designer and front-end developer. I build custom-coded, responsive websites with search in mind from day one. AI is part of my toolkit; the design decisions, the code review and the final quality are mine.
+View work
+Start a project
+About me
+Focus
+Website design & front-end
+Approach
+Custom code, no templates
+Working languages
+English · Persian
+Amirali Eftekhari SisiTehran, Iran
+Currently accepting new website design and development projects — remote, worldwide.Get in touch
+
+
+## Why
+01 Why work with me
+One person, from design to code. No hand-offs.
+You’re not hiring an agency. From the first conversation to launch, you work directly with the person who designs your site and writes its code.
+Custom codeHand-built, not templated
+Every page is written for your project — lightweight, fast and free of plugin bloat.
+Design + DevDesigned and built by the same hands
+What gets designed is what gets shipped. No details lost between designer and developer.
+Search-awareReadable by search engines
+Semantic HTML, structured data and solid performance are part of the code from the start.
+Human-led AIAI as a tool, not an autopilot
+Faster research and implementation — with human review and judgment at every step.
+Who is Amirali Eftekhari Sisi?
+An independent website designer and front-end developer based in Tehran, Iran, and the person behind the personal brand aisitesaz.
+What does aisitesaz do?
+Designs and develops personal, corporate, service and ecommerce websites, redesigns existing sites and implements technical SEO foundations. See services
+How do I start a project?
+Send a short brief through the form below, or message me on Telegram or WhatsApp. I usually reply within one business day. Start a project
+
+
+## Portfolio
+02 Portfolio
+Selected work
+Every project is labelled for what it is — personal project, concept or client work. Nothing built for myself is presented as a client commission.
+All
+Personal
+AI-assisted
+Concept
+Client work
+aisitesaz.com
+Personal Project
+aisitesaz.com — personal portfolio
+Design and development of this website: a four-language Persian/English/Armenian/Arabic portfolio with light and dark themes, a content architecture built for search and answer engines, and a project inquiry form. No framework — plain HTML, CSS and JavaScript.
+Type: Personal websiteRole: Design, front-end, content, SEOYear: 2026
+HTML5
+CSS3
+JavaScript
+RTL / i18n
+JSON-LD
+AI-assisted
+Read the case study
+Lazat-e Ta’amha
+Concept Project
+Lazat-e Ta’amha — restaurant and café website concept
+A concept website for a luxury restaurant and café: interactive menu with search, order cart, table reservation and dark and light themes. Framework-free, with WebP-optimised images. No real client.
+Type: Restaurant website conceptRole: UI design, front-end developmentYear: 2026
+HTML5
+CSS3
+JavaScript
+RTL
+Dark / Light
+WebP
+Read the case study
+Your project
+The next one could be yours
+Planning a personal, corporate or ecommerce website? Send a short note and we’ll talk through the right approach.
+Start a project
+
+
+## Services
+03 Services
+What I can build for you
+Every service is grounded in custom front-end development. Scope is agreed in writing before any work begins.
+01Personal Website Design
+Portfolios and online résumés for professionals, creatives and freelancers, built around personal identity.
+02Corporate Website Design
+Clear presentation of a company, its services and team — structured to earn trust.
+03Service Website Design
+For clinics, schools, restaurants and service businesses, with a clear path to contact or booking.
+04Ecommerce Website Design
+Shopping experience and storefront UI for fashion, accessories and retail — from product page to cart.
+05Website Redesign
+A fresh look and better UX for your current site, keeping your content and improving speed and technical SEO.
+06Front-End Development
+Turning existing designs into clean, responsive, accessible HTML, CSS and JavaScript.
+07UI/UX Design
+Visual hierarchy, information architecture and responsive interfaces that make a site easy to use.
+08AI-Assisted Website Development
+Professional use of AI tools for speed and accuracy, with full human review.
+09Search-Ready Foundations
+Technical SEO · AEO · GEO · SXOTechnical SEO basics, structured data and content architecture that search and AI systems can understand.
+Implemented in code — not SEO consulting or guaranteed rankings
+On WordPress: my focus is custom code, and I don’t present myself as a WordPress specialist. If your project genuinely needs an off-the-shelf CMS, we’ll discuss it openly before starting. See the work or read the FAQ.
+
+
+## Ai Workflow
+04 How I work
+How AI fits into my workflow
+AI makes the work faster and more thorough, but it doesn’t build websites “automatically”. Here’s how the work is split:
+Assistant — where AI helps
+Research & ideationReviewing competitors and common patterns; summarising project information quickly.
+Information architecture & UI explorationTrying several structures and layouts before committing to one.
+Code assistance & debuggingSuggesting code, tracking down bugs and checking browser compatibility.
+Content structuring & optimisationOrganising copy and FAQs; suggesting performance improvements.
+Human judgment — where I’m accountable
+Architecture & design decisionsWhat goes where, and why.
+Review & editingEvery line of code and copy is read and corrected before it’s used.
+Quality controlCross-browser and device testing, accessibility and performance.
+Final implementationThe code you receive is understood and approved.
+AI speeds things up. Human judgment is what makes it good.
+
+
+## Skills
+05 Skills
+Skills & technology
+No made-up percentages — just an honest level for each skill.
+Website
+✍️HTML5Core
+✨CSS3Core
+⚡JavaScriptWorking knowledge
+📱Responsive designCore
+🌍RTL & multilingualCore
+Design
+🖌️UI/UXCore
+🧭Visual hierarchyCore
+🧱Design systemsWorking knowledge
+♿AccessibilityWorking knowledge
+Search
+📈Technical SEOWorking knowledge
+🔖On-page SEOWorking knowledge
+🏷️Structured dataWorking knowledge
+🤖AEO · GEOWorking knowledge
+🎯SXOFamiliar
+🤖AI-assisted developmentCore
+💬Prompt engineeringCore
+🔬AI researchCore
+🖼️Screenshot-to-codeCore
+Core daily, independent workWorking knowledge used in projectsFamiliar conceptual understanding, actively deepening
+AI and development tools I use
+Claude
+ChatGPT
+Codex
+Gemini
+GitHub Copilot
+Hope AI
+Bit Cloud
+Lighthouse
+
+
+## Process
+06 Process
+From first conversation to launch, in eight steps
+Each step has a clear, reviewable output, and nothing moves forward without your sign-off. Related services
+01Discovery
+Goals, audience, content and constraints, agreed together.
+02Structure & architecture
+Sitemap, user journeys and content hierarchy.
+03UI/UX design
+Visual design, typography and interface behaviour.
+04Front-end development
+Clean, maintainable, custom code.
+05Responsive & accessibility
+Mobile, tablet and desktop; keyboard and contrast checks.
+06SEO · AEO · GEO
+Metadata, structured data and answer-first content.
+07Testing
+Browsers, performance, forms and links.
+08Final delivery
+Launch, hand-over of files and guidance on updates.
+
+
+## About
+08 About
+Amirali Eftekhari Sisi
+Website designer and front-end developer based in Tehran, Iran. I work independently and I’m the person behind the personal brand aisitesaz.
+I began with structured training in website design and have grounded those skills with two certificates and real hands-on projects. I care that the sites I build are fast, work properly on every device, and are easy for both search engines and AI systems to understand.
+I use AI tools deliberately, so more time goes into what actually matters: careful design, clean code and clear communication with clients.
+Role
+Website Designer & Front-End Developer
+Location
+Tehran, Iran
+Engagement
+Independent freelancer · remote
+Languages
+Persian, English
+Website design
+Front-end
+UI/UX
+AI-assisted development
+Search-aware architecture
+Tell me about your projectCertificates
+
+
+## Certificates
+09 Certificates
+Training & certificates
+Select a certificate to view the full image.
+Enlarge
+Skills Certificate — Introductory Website Page Designer
+Technical and Vocational Training Organization (TVTO), Iran
+Field
+Information technology
+Training
+90 hours
+Score
+80 / 100 (Good)
+Issued
+2026
+Skills: website page structure, HTML, CSS and page design fundamentals. Original document is in Persian.
+Enlarge
+Training Certificate — Web Designer & Developer
+Quality Assessment Lia (QAL)
+Held in
+Tehran, Iran
+Duration
+90 hours
+Date
+November 2025
+Certificate of course attendance. As stated on the document itself, it is not an academic degree or a professional competence assessment.
+
+
+## Testimonials
+10 Testimonials
+Real feedback, once it’s earned
+You won’t find invented reviews here. Client testimonials are published only with the client’s name and permission, after a project is complete. Until then, the best evidence is the work, the certificates and a transparent process.
+Ratings & reviews
+No reviews yet · Rating: — out of 5
+Share your experience
+
+
+## Faq
+11 FAQ
+Short, direct answers
+Can’t find your question? Ask me directly.
+What services does Amirali Eftekhari Sisi offer?
+Design and front-end development of personal, corporate, service and ecommerce websites, redesigns of existing sites, UI/UX design and technical SEO foundations — all delivered directly by me as an independent freelancer. See services
+Are the websites custom-coded?
+Yes. The core service is custom front-end development in HTML, CSS and JavaScript — no templates and no page builders. The result is lighter, faster and shaped exactly around your project.
+Do you build WordPress websites?
+WordPress isn’t my specialty. If your project genuinely needs an off-the-shelf CMS, we’ll discuss it honestly before starting and I’ll recommend what fits — but I don’t claim to be a WordPress expert.
+What does AI-assisted web design mean?
+I use AI tools for research, ideation, exploring layouts, coding assistance, debugging and content structuring. Architecture, design decisions, code review and final quality control remain human. How I work
+How does the process work?
+Eight stages: discovery, structure and architecture, UI/UX design, front-end development, responsive and accessibility work, SEO/AEO/GEO, testing and final delivery. You get something to review at every stage. See the steps
+Are the websites responsive?
+Yes. Design starts mobile-first and is tested from 320px-wide phones up to large desktop screens — no horizontal scrolling, and touch targets sized for fingers.
+Do you follow SEO principles?
+Technical SEO foundations are built into the code: semantic HTML, a proper heading structure, metadata, structured data, performance and image alt text. This is implementation — not SEO consulting or guaranteed rankings.
+What is AEO?
+Answer Engine Optimization: structuring content so answer engines and voice assistants can pull short, accurate answers straight from it — much like this FAQ.
+What is GEO?
+Generative Engine Optimization: making a site’s facts clear, consistent and citable for generative engines such as ChatGPT, Gemini and Google’s AI search — who, what, where and how.
+How can I start a project?
+Fill in the short form on this page, or message me on Telegram or WhatsApp. I usually reply within one business day. Go to the form
+
+
+## Contact
+12 Contact
+Start a project
+Write a few lines about your project. I prefer written communication — details get captured accurately and I can give you a considered reply.
+Telegram@Ai_sitesaz
+WhatsAppText message
+Emailaisitesaz@gmail.com
+Instagram@aisitesaz
+Tehran, Iran · working remotelyTypical reply time: within one business day
+Project inquiry
+Only four fields are required. Your details are used solely to reply to this request.
+Leave empty
+Name
+How to reach youEmail, WhatsApp number or Telegram username
+Project type
+Choose one
+Personal website / portfolio
+Corporate website
+Service business website
+Online store
+Industrial / B2B
+News / portal
+Landing page
+Website redesign
+Front-end build from a design
+Other
+Short project description
+Budget (optional)Not sure yetUnder USD 500USD 500–1,500USD 1,500–3,000Over USD 3,000
+Timeline (optional)FlexibleAs soon as possibleWithin a monthIn 2–3 months
+Send request
+No newsletters. No data sharing.
+
+## Pricing
+Indicative price ranges for front-end-focused site types (personal, corporate, service, B2B, online-store front end, landing page, portfolio, restaurant/café, travel, medical) with template-based, redesign and fully custom options are shown on the pricing section of the Persian page in Iranian toman and change with the exchange rate. International projects are quoted individually.
+
+
+## Case study: Lazat-e Ta’amha (concept project)
+Source: https://aisitesaz.com/en/portfolio/lazat/ · Persian: https://aisitesaz.com/portfolio/lazat/ · Armenian: https://aisitesaz.com/hy/portfolio/lazat/ · Arabic: https://aisitesaz.com/ar/portfolio/lazat/
+Live demo (not indexed, concept only): https://aisitesaz.com/portfolio/lazat/demo/
+Status: concept project, 2026. There is no real client; all copy, figures and contact details in the demo are placeholders.
+Scope: a five-page Persian (right-to-left) website for a fictional restaurant and café — Home, About, Menu, Articles, Contact. Interactive menu with search and category filter, order cart, table-reservation form, and dark and light themes.
+Role: UI design, front-end development, placeholder content. Technology: plain HTML, CSS and JavaScript — no framework, no build step.
+Design: default dark theme (black #0B0B0B, bronze gold #C99B5B, ivory #F4EFE6, burgundy #542B30 as soft background lighting) and a light theme on a cream background with a darker bronze (#8A5E2B). Vazirmatn variable font served from the site itself.
+Performance: twelve PNG images (1.4–2.2 MB each) converted to WebP, reducing image weight from 19.4 MB to 1.2 MB; whole site about 1.5 MB. Tested at 360, 390 and 768 px wide; two horizontal-scroll bugs found and fixed.
+Accessibility: skip link, dialogs close with Escape, aria-live announcements for cart and menu results, prefers-reduced-motion respected.
+Limitations (stated openly): the reservation and newsletter forms validate in the browser only and send nothing; header and footer are built with JavaScript; the map, address, phone number and home-page figures are placeholders; the intro-video button shows a placeholder message; this version is Persian only.
+AI role: AI was used to explore layouts, draft code and find bugs; design decisions, content choices and final review were human. The food and interior images were generated with AI and are placeholders for the restaurant's own photography.
+No traffic, booking or sales statistics are published because the project is a concept.
